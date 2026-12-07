@@ -1,0 +1,14 @@
+# У git — лише каркас: правила, інструменти, структура папок. Фільми, медіа й герої — ні.
+# Тому ігнорується все, а потрібне дозволено поіменно.
+*
+!*/
+!.gitignore
+!.gitkeep
+!/CLAUDE.md
+!/GENERATION_MODES.md
+!/AGENT_GUIDE.md
+!/tools/*.py
+!/_library/voice_mode.md
+!/_library/prompts/*.md
+/films/*
+!/films/.gitkeep
